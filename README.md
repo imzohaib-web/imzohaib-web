@@ -14,14 +14,11 @@
 <a href="mailto:umerzohaibumer@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/imzohaib-web"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=imzohaib-web&label=Profile%20views&color=7c3aed&style=flat-square" alt="Profile views" />
-
 </div>
 
 <br/>
 
 <!-- ═══════════════ ABOUT ═══════════════ -->
- # Zohaib Umer
 
 **Full-Stack / AI Engineer. I build web products where LLMs do a specific, useful job.**
 
@@ -31,25 +28,7 @@ React and Node.js on the product side, Python and FastAPI on the AI side. Final-
 
 ---
 
-
-## Selected work
-
-### [JobPilot](https://github.com/imzohaib-web/Job-hunter-AI)
-An AI job-hunt assistant that parses a resume, discovers and ranks jobs, tailors application material and tracks applications.
-
-- Three services: React web app, Express API gateway and a FastAPI + LangGraph AI service
-- Hybrid ranking with BM25 and sentence embeddings; background jobs on BullMQ and Redis
-- `TypeScript` `Python` `MongoDB` `Redis` `Docker Compose` `Clerk`
-
-### [CareerPilot AI](https://github.com/imzohaib-web/CareerPilot-AI) · [Live](https://careerpilot-ai.vercel.app)
-A career mentor covering resume analysis, skill gaps, learning roadmaps and interview practice. Team project, finalist at the Alibaba Cloud AI Hackathon Pakistan 2026.
-
-- RAG over a curated career knowledge base, using Qwen and MongoDB Atlas Vector Search
-- `React` `TypeScript` `FastAPI` `MongoDB Atlas` `Qwen`
-
-
-<!-- ═══════════════ TECH STACK ═══════════════ -->
-## Engineering focus
+<!-- ═══════════════ Engineering focus═══════════════ -->
 
 - **Full-stack products:** from interface to data model and deployment setup
 - **LLM applications:** multi-step workflows built around a real user task
