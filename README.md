@@ -34,7 +34,6 @@ React and Node.js on the product side, Python and FastAPI on the AI side. Final-
 - **Backend and APIs:** service boundaries, authentication, background processing
 
 ## Stack
-
 <table>
 <tr>
 <td><b>Frontend</b></td>
