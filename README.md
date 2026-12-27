@@ -24,8 +24,6 @@
 
 React and Node.js on the product side, Python and FastAPI on the AI side. Final-year BS Software Engineering at COMSATS University Islamabad, Wah Campus.
 
-[Portfolio](https://my-portfolio-three-plum-12.vercel.app) · [LinkedIn](https://www.linkedin.com/in/zohaib-umer/) · [Email](mailto:umerzohaibumer@gmail.com)
-
 ---
 
 <!-- ═══════════════ Engineering focus═══════════════ -->
