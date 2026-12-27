@@ -34,14 +34,25 @@ React and Node.js on the product side, Python and FastAPI on the AI side. Final-
 - **Backend and APIs:** service boundaries, authentication, background processing
 
 ## Stack
-<div align="center">
 
-| | |
-|:--|:--|
-| **🌐 Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap&theme=dark" alt="frontend" /> |
-| **⚙️ Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="backend" /> |
-| **🗄️ Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="databases" /> |
-| **💻 Languages** | <img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp&theme=dark" alt="languages" /> |
-| **☁️ Cloud & Deploy** | <img src="https://skillicons.dev/icons?i=aws,netlify&theme=dark" alt="cloud" /> <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" height="48" alt="Render" /> |
-| **🧰 Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="tools" /> |
-| **🤖 AI / ML** | <img src="https://skillicons.dev/icons?i=py,tensorflow,sklearn&theme=dark" alt="ai" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="48" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="48" alt="Pandas" /> |
+<table>
+<tr>
+<td><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=react" width="40" height="40" alt="React" title="React" /> <img src="https://skillicons.dev/icons?i=nextjs" width="40" height="40" alt="Next.js" title="Next.js" /> <img src="https://skillicons.dev/icons?i=ts" width="40" height="40" alt="TypeScript" title="TypeScript" /> <img src="https://skillicons.dev/icons?i=js" width="40" height="40" alt="JavaScript" title="JavaScript" /> <img src="https://skillicons.dev/icons?i=tailwind" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" /> <img src="https://skillicons.dev/icons?i=vite" width="40" height="40" alt="Vite" title="Vite" /></td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs" width="40" height="40" alt="Node.js" title="Node.js" /> <img src="https://skillicons.dev/icons?i=express" width="40" height="40" alt="Express" title="Express" /> <img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="Python" title="Python" /> <img src="https://skillicons.dev/icons?i=fastapi" width="40" height="40" alt="FastAPI" title="FastAPI" /></td>
+</tr>
+<tr>
+<td><b>AI</b></td>
+<td>LangGraph · RAG · FAISS<br>Sentence Transformers<br>Groq · Qwen</td>
+</tr>
+<td><b>Data</b></td>
+<td><img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40" alt="MongoDB" title="MongoDB" /> <img src="https://skillicons.dev/icons?i=redis" width="40" height="40" alt="Redis" title="Redis" /></td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git" title="Git" /> <img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker" title="Docker" /> <img src="https://skillicons.dev/icons?i=postman" width="40" height="40" alt="Postman" title="Postman" /> <img src="https://skillicons.dev/icons?i=vercel" width="40" height="40" alt="Vercel" title="Vercel" /></td>
+</tr>
+</table>
