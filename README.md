@@ -1,97 +1,53 @@
-<!-- ═══════════════ HEADER ═══════════════ -->
-<div align="center">
+# Zohaib Umer
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=Zohaib%20Umer&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%20Enthusiast&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Zohaib Umer banner" />
+**Full-Stack / AI Engineer. I build web products where LLMs do a specific, useful job.**
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+scalable+web+applications;Turning+ideas+into+production-ready+products;Full-Stack+%C3%97+AI+%E2%80%94+always+learning;Software+Engineering+student+%40+COMSATS+Wah" alt="Typing animation" />
-</a>
+React and Node.js on the product side, Python and FastAPI on the AI side. Final-year BS Software Engineering at COMSATS University Islamabad, Wah Campus.
 
-<br/>
+[Portfolio](https://my-portfolio-three-plum-12.vercel.app) · [LinkedIn](https://www.linkedin.com/in/zohaib-umer/) · [Email](mailto:umerzohaibumer@gmail.com)
 
-<a href="https://www.linkedin.com/in/zohaib-umer/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:umerzohaibumer@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/imzohaib-web"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+---
 
-<img src="https://komarev.com/ghpvc/?username=imzohaib-web&label=Profile%20views&color=7c3aed&style=flat-square" alt="Profile views" />
+## Selected work
 
-</div>
+### [JobPilot](https://github.com/imzohaib-web/Job-hunter-AI)
+An AI job-hunt assistant that parses a resume, discovers and ranks jobs, tailors application material and tracks applications.
 
-<br/>
+- Three services: React web app, Express API gateway and a FastAPI + LangGraph AI service
+- Hybrid ranking with BM25 and sentence embeddings; background jobs on BullMQ and Redis
+- `TypeScript` `Python` `MongoDB` `Redis` `Docker Compose` `Clerk`
 
-<!-- ═══════════════ ABOUT ═══════════════ -->
-## 👨‍💻 About Me
+### [CareerPilot AI](https://github.com/imzohaib-web/CareerPilot-AI) · [Live](https://careerpilot-ai.vercel.app)
+A career mentor covering resume analysis, skill gaps, learning roadmaps and interview practice. Team project, finalist at the Alibaba Cloud AI Hackathon Pakistan 2026.
 
-```js
-const zohaib = {
-  role: "Full-Stack Developer Intern @ EziTech",
-  studying: "BS Software Engineering · COMSATS University Islamabad, Wah Campus",
-  location: "Wah Cantt, Pakistan 🇵🇰",
-  focus: ["Full-Stack Web Development", "Artificial Intelligence", "Scalable Architecture"],
-  currentlyLearning: ["Docker", "Cloud Deployment"],
- 
-};
-```
+- RAG over a curated career knowledge base, using Qwen and MongoDB Atlas Vector Search
+- `React` `TypeScript` `FastAPI` `MongoDB Atlas` `Qwen`
 
-> *I enjoy building modern, scalable web applications that solve real-world problems, while continuously learning new technologies.*
+### [RAG Knowledge Assistant](https://github.com/imzohaib-web/RAG-Knowledge-Assistant)
+Ask questions about your PDFs and get answers with the source pages shown.
 
-<br/>
+- Chunking, embeddings, FAISS retrieval and grounded generation through Groq
+- `React` `FastAPI` `FAISS` `Hugging Face` `Groq`
 
-<!-- ═══════════════ TECH STACK ═══════════════ -->
-## 🛠️ Tech Stack
+### [Property Desk](https://github.com/imzohaib-web/plots-property-management)
+A seller operations app for property management, designed for daily use on a single office computer.
 
-<div align="center">
+- One Express server delivers both the API and the React build; MongoDB transactions for sales and updates
+- `React` `Express` `MongoDB Atlas`
 
-| | |
-|:--|:--|
-| **🌐 Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap&theme=dark" alt="frontend" /> |
-| **⚙️ Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="backend" /> |
-| **🗄️ Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="databases" /> |
-| **💻 Languages** | <img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp&theme=dark" alt="languages" /> |
-| **☁️ Cloud & Deploy** | <img src="https://skillicons.dev/icons?i=aws,netlify&theme=dark" alt="cloud" /> <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" height="48" alt="Render" /> |
-| **🧰 Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="tools" /> |
-| **🤖 AI / ML** | <img src="https://skillicons.dev/icons?i=py,tensorflow,sklearn&theme=dark" alt="ai" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="48" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="48" alt="Pandas" /> |
-| **📚 Learning** | <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="docker" /> |
+## Engineering focus
 
-</div>
+- **Full-stack products:** from interface to data model and deployment setup
+- **LLM applications:** multi-step workflows built around a real user task
+- **Retrieval:** chunking, embeddings, vector and keyword ranking
+- **Backend and APIs:** service boundaries, authentication, background processing
 
-<br/>
+## Stack
 
-<!-- ═══════════════ STATS ═══════════════ -->
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=imzohaib-web&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=7c3aed&text_color=e2e8f0&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imzohaib-web&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&text_color=e2e8f0&langs_count=8" alt="Top languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=imzohaib-web&theme=tokyonight&hide_border=true&background=0f0c29&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=imzohaib-web&bg_color=0f0c29&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true&title_color=a78bfa" alt="Contribution graph" width="100%" />
-
-</div>
-
-<br/>
-
-<!-- ═══════════════ GOALS ═══════════════ -->
-## 🎯 Currently
-
-- 🔭 Building production-grade full-stack apps with the MERN stack
-- 🌱 Learning **Docker** and cloud deployment workflows
-- 🤖 Exploring practical **AI integrations** in web products
-- 🤝 Open to collaborating on **full-stack & AI projects**
-
-<br/>
-
-<!-- ═══════════════ QUOTE + FOOTER ═══════════════ -->
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote" />
-
-<br/><br/>
-
-**⭐ If you like what you see, drop a star on my repos, it keeps me building!**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="footer" />
-
-</div>
+| Area | Tools |
+| :-- | :-- |
+| Frontend | React, TypeScript, JavaScript, Vite, Tailwind CSS |
+| Backend | Node.js, Express, Python, FastAPI, REST APIs |
+| AI | RAG, LangGraph, Sentence Transformers, FAISS, Groq, Qwen |
+| Data | MongoDB, Redis |
+| Tools | Git, Docker Compose, Postman, Vercel |
